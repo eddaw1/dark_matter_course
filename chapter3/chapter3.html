@@ -156,6 +156,10 @@ const thebe_selector_output = ".output, .cell_output"
 <li class="toctree-l1"><a class="reference internal" href="../chapter2/chapter2.html">Lecture 2</a></li>
 <li class="toctree-l1 current active"><a class="current reference internal" href="#">Lecture 3</a></li>
 <li class="toctree-l1"><a class="reference internal" href="../chapter4/chapter4.html">Lecture 4</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../chapter5/chapter5.html">Lecture 5</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../chapter6/chapter6.html">Lecture 6</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../chapter7/chapter7.html">Lecture 7</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../chapter8/chapter8.html">Lecture 8</a></li>
 </ul>
 
     </div>
@@ -429,7 +433,7 @@ a_{fi}&amp;=\int\,dt\,e^{\frac{+iE_ft}{\hbar}}e^{\frac{-iE_it}{\hbar}}
 <div class="math notranslate nohighlight">
 \[\begin{split}\begin{align*}
 \int\,dt\,e^{\frac{+i(E_f-E_i)t}{\hbar}}&amp;=2\pi\delta\left(\frac{E_f}{\hbar}-\frac{E_i}{\hbar}\right) \\
-&amp;=\frac{2\pi}{\hbar}\delta(E_f-E_i)
+&amp;=2\pi\hbar\delta(E_f-E_i)
 \tag{3.2}
 \end{align*}\end{split}\]</div>
 <p>This integral can therefore be interpreted as enforcing energy conservation. In a real scattering event, as we have seen from the hard sphere model, the WIMP recoils, and hence energy conservation leads to the sum of the nuclear recoil energy and the wimp recoil energy equaling the incident WIMP energy. In this quantum mechanical analysis, we are approximating the nucleus as a stationary scattering potential, because we have explicitly written <span class="math notranslate nohighlight">\(V(\vec{r})\)</span>, so the potential doesn’t have any time dependence. It is not surprising that this leads to a requirement that the initial and final energies of the WIMP are the same. It’s an approximate treatment, but as you will see it does allow us to learn some other interesting things about the interaction - interesting but not particularly fortunate if you are an experimentalist.</p>
@@ -502,7 +506,7 @@ dominates.</p>
 <p>Equations 3.2 and 3.3 then get substituted into Equation 3.1 so that <span class="math notranslate nohighlight">\(a_{fi}\)</span>, the scattering amplitude to first order in perturbation theory, is given by</p>
 <div class="math notranslate nohighlight">
 \[\begin{align*}
-a_{fi}=\frac{2\pi}{\hbar}\delta(E_f-E_i)4\pi R^2 V_0\frac{\sin{kR}}{kR}
+a_{fi}=2\pi\hbar\delta(E_f-E_i)4\pi R^2 V_0\frac{\sin{kR}}{kR}
 \end{align*}\]</div>
 <p>The probability of the scattering is proportional to <span class="math notranslate nohighlight">\(|a_{fi}|^2\)</span>. This expression is not so easy to square exactly because it contains the square of a delta. The important point for the physics, however, is that the
 <span class="math notranslate nohighlight">\(|a_{fi}|^2\)</span> is proportional to <span class="math notranslate nohighlight">\(F^2(k)\)</span>, equal to</p>
