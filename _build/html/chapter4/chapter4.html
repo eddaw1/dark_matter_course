@@ -65,6 +65,7 @@ const thebe_selector_output = ".output, .cell_output"
     <script>DOCUMENTATION_OPTIONS.pagename = 'chapter4/chapter4';</script>
     <link rel="index" title="Index" href="../genindex.html" />
     <link rel="search" title="Search" href="../search.html" />
+    <link rel="next" title="Detectable Signals from Nuclear Recoils" href="../chapter5/chapter5.html" />
     <link rel="prev" title="Lecture 3 - Quantum analysis of WIMP nucleus scattering" href="../chapter3/chapter3.html" />
   <meta name="viewport" content="width=device-width, initial-scale=1"/>
   <meta name="docsearch:language" content="None"/>
@@ -155,6 +156,10 @@ const thebe_selector_output = ".output, .cell_output"
 <li class="toctree-l1"><a class="reference internal" href="../chapter2/chapter2.html">Lecture 2</a></li>
 <li class="toctree-l1"><a class="reference internal" href="../chapter3/chapter3.html">Lecture 3</a></li>
 <li class="toctree-l1 current active"><a class="current reference internal" href="#">Lecture 4</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../chapter5/chapter5.html">Lecture 5</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../chapter6/chapter6.html">Lecture 6</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../chapter7/chapter7.html">Lecture 7</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../chapter8/chapter8.html">Lecture 8</a></li>
 </ul>
 
     </div>
@@ -404,7 +409,7 @@ F^2(E_R)&amp;= \frac{\sin^2(\frac{R\sqrt{2(m_Nc^2)E_R}}{\hbar c})}{\frac{2(m_Nc^
 \frac{dR}{dE_R}(v_w)\,{\rm [GeV^{-1}s^{-1}]}&amp;=R_{\rm TOT}(v_w)\times 
 F^2(E_R)\times\frac{(m_Nc^2)\,{\rm [GeV]}}{2(\mu c^2\,{\rm [GeV]})^2\frac{v_w^2}{c^2}}\\
 &amp;=\frac{10^{-31}\,M_D\,{\rm [kg]}\,N_A\,F^2(E_R)\,\sigma_{\rm NUC}\,{\rm [pb]}\,
-\rho_{\rm H}\,{\rm [GeV/cc]}\,(m_nc^2)\,{\rm [GeV]}\,v_w\,{\rm [ms^{-1}]}}
+\rho_{\rm H}\,{\rm [GeV/cc]}\,(m_Nc^2)\,{\rm [GeV]}\,v_w\,{\rm [ms^{-1}]}}
 {2A\,(m_wc^2)\,[\rm GeV]\,(\mu c^2\,{\rm [GeV]})^2\frac{v_w^2}{c^2}}
 \end{align*}\end{split}\]</div>
 </section>
@@ -422,10 +427,10 @@ F^2(E_R)\times\frac{(m_Nc^2)\,{\rm [GeV]}}{2(\mu c^2\,{\rm [GeV]})^2\frac{v_w^2}
 \[\begin{split}\begin{align*}
 \frac{dR}{dE_R}(v_w)\,{\rm [GeV^{-1}s^{-1}]}&amp;=
 \frac{10^{-31}\,M_D\,{\rm [kg]}\,N_A\,F^2(E_R)\,A^2\sigma_{\rm N}\,{\rm [pb]}\,
-\rho_{\rm H}\,{\rm [GeV/cc]}\,(m_nc^2)\,{\rm [GeV]}\,v_w\,{\rm [ms^{-1}]}}
+\rho_{\rm H}\,{\rm [GeV/cc]}\,(m_Nc^2)\,{\rm [GeV]}\,v_w\,{\rm [ms^{-1}]}}
 {2\,(m_wc^2)\,[\rm GeV]\,(\mu c^2\,{\rm [GeV]})^2\frac{v_w^2}{c^2}} \\
 &amp;=\frac{10^{-31}c^2\,M_D\,{\rm [kg]}\,N_A\,F^2(E_R)\,A^2\sigma_{\rm N}\,{\rm [pb]}\,
-\rho_{\rm H}\,{\rm [GeV/cc]}\,(m_nc^2)\,{\rm [GeV]}}
+\rho_{\rm H}\,{\rm [GeV/cc]}\,(m_Nc^2)\,{\rm [GeV]}}
 {2\,(m_wc^2)\,{\rm [GeV]}\,(\mu c^2\,{\rm [GeV]})^2\,v_w\,{\rm [ms^{-1}]}} \\
 &amp;=Q\times\frac{1}{v_w}
 \end{align*}\end{split}\]</div>
@@ -472,7 +477,7 @@ v_{\rm min}=\sqrt{\frac{m_NE_R}{2\mu^2}}
 \[\begin{align*}
 \frac{dR}{dE_R}\,{\rm [GeV^{-1}s^{-1}]}&amp;=
 \frac{10^{-31}c\,M_D\,{\rm [kg]}\,N_A\,F^2(E_R)\,A^2\sigma_{\rm N}\,{\rm [pb]}\,
-\rho_{\rm H}\,{\rm [GeV/cc]}\,(m_nc^2)\,{\rm [GeV]}}
+\rho_{\rm H}\,{\rm [GeV/cc]}\,(m_Nc^2)\,{\rm [GeV]}}
 {(m_wc^2)\,{\rm [GeV]}\,(\mu c^2\,{\rm [GeV]})^2\sqrt{\pi}\,\left(\frac{v_0}{c}\right)}
 \times\exp\left(\frac{-(m_Nc^2)\,{\rm [GeV]\,E_R\,{\rm [GeV]}}}{2(\mu c^2\,{\rm [GeV]})^2\left(\frac{v_0^2}{c^2}\right)}\right).
 \end{align*}\]</div>
@@ -486,11 +491,11 @@ rate unit, is events per kilogram of detector per keV, per day. The above rate i
 \[\begin{split}\begin{align*}
 \left(\frac{1}{M_D}\frac{dR}{dE_R}\right)\,{\rm [D.R.U.]}=&amp;
 \frac{8.64\times10^{-33}c\,N_A\,F^2(E_R)\,A^2\sigma_{\rm N}\,{\rm [pb]}\,
-\rho_{\rm H}\,{\rm [GeV/cc]}\,(m_nc^2)\,{\rm [GeV]}}
+\rho_{\rm H}\,{\rm [GeV/cc]}\,(m_Nc^2)\,{\rm [GeV]}}
 {(m_wc^2)\,{\rm [GeV]}\,(\mu c^2\,{\rm [GeV]})^2\sqrt{\pi}\,\left(\frac{v_0}{c}\right)} \\
 &amp;\times\exp\left(\frac{-(m_Nc^2)\,{\rm [GeV]\,E_R\,{\rm [GeV]}}}{2(\mu c^2\,{\rm [GeV]})^2\left(\frac{v_0^2}{c^2}\right)}\right)\\
 =&amp;\frac{0.87\,F^2(E_R)\,A^2\sigma_{\rm N}\,{\rm [pb]}\,
-\rho_{\rm H}\,{\rm [GeV/cc]}\,(m_nc^2)\,{\rm [GeV]}}
+\rho_{\rm H}\,{\rm [GeV/cc]}\,(m_Nc^2)\,{\rm [GeV]}}
 {(m_wc^2)\,{\rm [GeV]}\,(\mu c^2\,{\rm [GeV]})^2\,\left(\frac{v_0}{c}\right)} \\
 &amp;\times\exp\left(\frac{-(m_Nc^2)\,{\rm [GeV]\,E_R\,{\rm [GeV]}}}{2(\mu c^2\,{\rm [GeV]})^2\left(\frac{v_0^2}{c^2}\right)}\right),
 \tag{4.2}
@@ -621,6 +626,15 @@ rate unit, is events per kilogram of detector per keV, per day. The above rate i
         <p class="prev-next-subtitle">previous</p>
         <p class="prev-next-title">Lecture 3 - Quantum analysis of WIMP nucleus scattering</p>
       </div>
+    </a>
+    <a class="right-next"
+       href="../chapter5/chapter5.html"
+       title="next page">
+      <div class="prev-next-info">
+        <p class="prev-next-subtitle">next</p>
+        <p class="prev-next-title">Detectable Signals from Nuclear Recoils</p>
+      </div>
+      <i class="fa-solid fa-angle-right"></i>
     </a>
 </div></div>
   
