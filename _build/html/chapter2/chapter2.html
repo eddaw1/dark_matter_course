@@ -1,13 +1,12 @@
 
-
 <!DOCTYPE html>
 
 
-<html >
+<html lang="en" data-content_root="../" >
 
   <head>
     <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="generator" content="Docutils 0.17.1: http://docutils.sourceforge.net/" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="viewport" content="width=device-width, initial-scale=1" />
 
     <title>Lecture 2 - Elastic scattering of WIMPs &#8212; My Jupyter Book</title>
   
@@ -19,56 +18,54 @@
   </script>
   
   <!-- Loaded before other Sphinx assets -->
-  <link href="../_static/styles/theme.css?digest=e353d410970836974a52" rel="stylesheet" />
-<link href="../_static/styles/bootstrap.css?digest=e353d410970836974a52" rel="stylesheet" />
-<link href="../_static/styles/pydata-sphinx-theme.css?digest=e353d410970836974a52" rel="stylesheet" />
+  <link href="../_static/styles/theme.css?digest=8d27b9dea8ad943066ae" rel="stylesheet" />
+<link href="../_static/styles/bootstrap.css?digest=8d27b9dea8ad943066ae" rel="stylesheet" />
+<link href="../_static/styles/pydata-sphinx-theme.css?digest=8d27b9dea8ad943066ae" rel="stylesheet" />
 
   
-  <link href="../_static/vendor/fontawesome/6.1.2/css/all.min.css?digest=e353d410970836974a52" rel="stylesheet" />
-  <link rel="preload" as="font" type="font/woff2" crossorigin href="../_static/vendor/fontawesome/6.1.2/webfonts/fa-solid-900.woff2" />
-<link rel="preload" as="font" type="font/woff2" crossorigin href="../_static/vendor/fontawesome/6.1.2/webfonts/fa-brands-400.woff2" />
-<link rel="preload" as="font" type="font/woff2" crossorigin href="../_static/vendor/fontawesome/6.1.2/webfonts/fa-regular-400.woff2" />
+  <link href="../_static/vendor/fontawesome/6.5.1/css/all.min.css?digest=8d27b9dea8ad943066ae" rel="stylesheet" />
+  <link rel="preload" as="font" type="font/woff2" crossorigin href="../_static/vendor/fontawesome/6.5.1/webfonts/fa-solid-900.woff2" />
+<link rel="preload" as="font" type="font/woff2" crossorigin href="../_static/vendor/fontawesome/6.5.1/webfonts/fa-brands-400.woff2" />
+<link rel="preload" as="font" type="font/woff2" crossorigin href="../_static/vendor/fontawesome/6.5.1/webfonts/fa-regular-400.woff2" />
 
-    <link rel="stylesheet" type="text/css" href="../_static/pygments.css" />
-    <link rel="stylesheet" href="../_static/styles/sphinx-book-theme.css?digest=14f4ca6b54d191a8c7657f6c759bf11a5fb86285" type="text/css" />
-    <link rel="stylesheet" type="text/css" href="../_static/togglebutton.css" />
-    <link rel="stylesheet" type="text/css" href="../_static/copybutton.css" />
-    <link rel="stylesheet" type="text/css" href="../_static/mystnb.4510f1fc1dee50b3e5859aac5469c37c29e427902b24a333a5f9fcb2f0b3ac41.css" />
-    <link rel="stylesheet" type="text/css" href="../_static/sphinx-thebe.css" />
-    <link rel="stylesheet" type="text/css" href="../_static/design-style.4045f2051d55cab465a707391d5b2007.min.css" />
+    <link rel="stylesheet" type="text/css" href="../_static/pygments.css?v=fa44fd50" />
+    <link rel="stylesheet" type="text/css" href="../_static/styles/sphinx-book-theme.css?v=a3416100" />
+    <link rel="stylesheet" type="text/css" href="../_static/togglebutton.css?v=13237357" />
+    <link rel="stylesheet" type="text/css" href="../_static/copybutton.css?v=76b2166b" />
+    <link rel="stylesheet" type="text/css" href="../_static/mystnb.4510f1fc1dee50b3e5859aac5469c37c29e427902b24a333a5f9fcb2f0b3ac41.css?v=be8a1c11" />
+    <link rel="stylesheet" type="text/css" href="../_static/sphinx-thebe.css?v=4fa983c6" />
+    <link rel="stylesheet" type="text/css" href="../_static/sphinx-design.min.css?v=95c83b7e" />
   
   <!-- Pre-loaded scripts that we'll load fully later -->
-  <link rel="preload" as="script" href="../_static/scripts/bootstrap.js?digest=e353d410970836974a52" />
-<link rel="preload" as="script" href="../_static/scripts/pydata-sphinx-theme.js?digest=e353d410970836974a52" />
+  <link rel="preload" as="script" href="../_static/scripts/bootstrap.js?digest=8d27b9dea8ad943066ae" />
+<link rel="preload" as="script" href="../_static/scripts/pydata-sphinx-theme.js?digest=8d27b9dea8ad943066ae" />
+  <script src="../_static/vendor/fontawesome/6.5.1/js/all.min.js?digest=8d27b9dea8ad943066ae"></script>
 
-    <script data-url_root="../" id="documentation_options" src="../_static/documentation_options.js"></script>
-    <script src="../_static/jquery.js"></script>
-    <script src="../_static/underscore.js"></script>
-    <script src="../_static/doctools.js"></script>
-    <script src="../_static/clipboard.min.js"></script>
-    <script src="../_static/copybutton.js"></script>
-    <script src="../_static/scripts/sphinx-book-theme.js?digest=5a5c038af52cf7bc1a1ec88eea08e6366ee68824"></script>
+    <script src="../_static/documentation_options.js?v=9eb32ce0"></script>
+    <script src="../_static/doctools.js?v=9a2dae69"></script>
+    <script src="../_static/sphinx_highlight.js?v=dc90522c"></script>
+    <script src="../_static/clipboard.min.js?v=a7894cd8"></script>
+    <script src="../_static/copybutton.js?v=f281be69"></script>
+    <script src="../_static/scripts/sphinx-book-theme.js?v=887ef09a"></script>
     <script>let toggleHintShow = 'Click to show';</script>
     <script>let toggleHintHide = 'Click to hide';</script>
     <script>let toggleOpenOnPrint = 'true';</script>
-    <script src="../_static/togglebutton.js"></script>
+    <script src="../_static/togglebutton.js?v=4a39c7ea"></script>
     <script>var togglebuttonSelector = '.toggle, .admonition.dropdown';</script>
-    <script src="../_static/design-tabs.js"></script>
-    <script>const THEBE_JS_URL = "https://unpkg.com/thebe@0.8.2/lib/index.js"
-const thebe_selector = ".thebe,.cell"
-const thebe_selector_input = "pre"
-const thebe_selector_output = ".output, .cell_output"
-</script>
-    <script async="async" src="../_static/sphinx-thebe.js"></script>
-    <script async="async" src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+    <script src="../_static/design-tabs.js?v=36754332"></script>
+    <script>const THEBE_JS_URL = "https://unpkg.com/thebe@0.8.2/lib/index.js"; const thebe_selector = ".thebe,.cell"; const thebe_selector_input = "pre"; const thebe_selector_output = ".output, .cell_output"</script>
+    <script async="async" src="../_static/sphinx-thebe.js?v=c100c467"></script>
+    <script>var togglebuttonSelector = '.toggle, .admonition.dropdown';</script>
+    <script>const THEBE_JS_URL = "https://unpkg.com/thebe@0.8.2/lib/index.js"; const thebe_selector = ".thebe,.cell"; const thebe_selector_input = "pre"; const thebe_selector_output = ".output, .cell_output"</script>
     <script>window.MathJax = {"options": {"processHtmlClass": "tex2jax_process|mathjax_process|math|output_area"}}</script>
+    <script defer="defer" src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
     <script>DOCUMENTATION_OPTIONS.pagename = 'chapter2/chapter2';</script>
     <link rel="index" title="Index" href="../genindex.html" />
     <link rel="search" title="Search" href="../search.html" />
-    <link rel="next" title="Lecture 3 - Perturbative quantum mechanical analysis of WIMP nuclear elastic scattering" href="../chapter3/chapter3.html" />
+    <link rel="next" title="Lecture 3 - Quantum analysis of WIMP nucleus scattering" href="../chapter3/chapter3.html" />
     <link rel="prev" title="Lecture 1 - Varieties of dark matter and suitable detectors" href="../chapter1/chapter1.html" />
   <meta name="viewport" content="width=device-width, initial-scale=1"/>
-  <meta name="docsearch:language" content="None"/>
+  <meta name="docsearch:language" content="en"/>
   </head>
   
   
@@ -76,7 +73,15 @@ const thebe_selector_output = ".output, .cell_output"
 
   
   
-  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <a id="pst-skip-link" class="skip-link" href="#main-content">Skip to main content</a>
+  
+  <div id="pst-scroll-pixel-helper"></div>
+  
+  <button type="button" class="btn rounded-pill" id="pst-back-to-top">
+    <i class="fa-solid fa-arrow-up"></i>
+    Back to top
+  </button>
+
   
   <input type="checkbox"
           class="sidebar-toggle"
@@ -111,11 +116,14 @@ const thebe_selector_output = ".output, .cell_output"
 </form></div>
   </div>
   
-    <nav class="bd-header navbar navbar-expand-lg bd-navbar">
-    </nav>
+    <header class="bd-header navbar navbar-expand-lg bd-navbar">
+    </header>
   
+
   <div class="bd-container">
     <div class="bd-container__inner bd-page-width">
+      
+      
       
       <div class="bd-sidebar-primary bd-sidebar">
         
@@ -130,6 +138,7 @@ const thebe_selector_output = ".output, .cell_output"
   
     <div class="sidebar-primary-items__start sidebar-primary__section">
         <div class="sidebar-primary-item">
+
   
 
 <a class="navbar-brand logo" href="../dark_matter_detection.html">
@@ -138,10 +147,22 @@ const thebe_selector_output = ".output, .cell_output"
   
   
   
+  
     <p class="title logo__title">My Jupyter Book</p>
   
 </a></div>
-        <div class="sidebar-primary-item"><nav class="bd-links" id="bd-docs-nav" aria-label="Main">
+        <div class="sidebar-primary-item">
+
+ <script>
+ document.write(`
+   <button class="btn navbar-btn search-button-field search-button__button" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <i class="fa-solid fa-magnifying-glass"></i>
+    <span class="search-button__default-text">Search</span>
+    <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+   </button>
+ `);
+ </script></div>
+        <div class="sidebar-primary-item"><nav class="bd-links bd-docs-nav" aria-label="Main">
     <div class="bd-toc-item navbar-nav active">
         
         <ul class="nav bd-sidenav bd-sidenav__home-link">
@@ -155,6 +176,11 @@ const thebe_selector_output = ".output, .cell_output"
 <li class="toctree-l1"><a class="reference internal" href="../chapter1/chapter1.html">Lecture 1</a></li>
 <li class="toctree-l1 current active"><a class="current reference internal" href="#">Lecture 2</a></li>
 <li class="toctree-l1"><a class="reference internal" href="../chapter3/chapter3.html">Lecture 3</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../chapter4/chapter4.html">Lecture 4</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../chapter5/chapter5.html">Lecture 5</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../chapter6/chapter6.html">Lecture 6</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../chapter7/chapter7.html">Lecture 7</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../chapter8/chapter8.html">Lecture 8</a></li>
 </ul>
 
     </div>
@@ -184,9 +210,9 @@ const thebe_selector_output = ".output, .cell_output"
   
     <div class="header-article-items__start">
       
-        <div class="header-article-item"><label class="sidebar-toggle primary-toggle btn btn-sm" for="__primary" title="Toggle primary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
+        <div class="header-article-item"><button class="sidebar-toggle primary-toggle btn btn-sm" title="Toggle primary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
   <span class="fa-solid fa-bars"></span>
-</label></div>
+</button></div>
       
     </div>
   
@@ -261,26 +287,28 @@ const thebe_selector_output = ".output, .cell_output"
 </button>
 
 
+
 <script>
 document.write(`
-  <button class="theme-switch-button btn btn-sm btn-outline-primary navbar-btn rounded-circle" title="light/dark" aria-label="light/dark" data-bs-placement="bottom" data-bs-toggle="tooltip">
-    <span class="theme-switch" data-mode="light"><i class="fa-solid fa-sun"></i></span>
-    <span class="theme-switch" data-mode="dark"><i class="fa-solid fa-moon"></i></span>
-    <span class="theme-switch" data-mode="auto"><i class="fa-solid fa-circle-half-stroke"></i></span>
+  <button class="btn btn-sm navbar-btn theme-switch-button" title="light/dark" aria-label="light/dark" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <span class="theme-switch nav-link" data-mode="light"><i class="fa-solid fa-sun fa-lg"></i></span>
+    <span class="theme-switch nav-link" data-mode="dark"><i class="fa-solid fa-moon fa-lg"></i></span>
+    <span class="theme-switch nav-link" data-mode="auto"><i class="fa-solid fa-circle-half-stroke fa-lg"></i></span>
   </button>
 `);
 </script>
 
+
 <script>
 document.write(`
   <button class="btn btn-sm navbar-btn search-button search-button__button" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
-    <i class="fa-solid fa-magnifying-glass"></i>
+    <i class="fa-solid fa-magnifying-glass fa-lg"></i>
   </button>
 `);
 </script>
-<label class="sidebar-toggle secondary-toggle btn btn-sm" for="__secondary"title="Toggle secondary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
+<button class="sidebar-toggle secondary-toggle btn btn-sm" title="Toggle secondary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
     <span class="fa-solid fa-list"></span>
-</label>
+</button>
 </div></div>
       
     </div>
@@ -316,16 +344,16 @@ document.write(`
               
                 
 <div id="searchbox"></div>
-                <article class="bd-article" role="main">
+                <article class="bd-article">
                   
   <section class="tex2jax_ignore mathjax_ignore" id="lecture-2-elastic-scattering-of-wimps">
-<h1>Lecture 2 - Elastic scattering of WIMPs<a class="headerlink" href="#lecture-2-elastic-scattering-of-wimps" title="Permalink to this headline">#</a></h1>
+<h1>Lecture 2 - Elastic scattering of WIMPs<a class="headerlink" href="#lecture-2-elastic-scattering-of-wimps" title="Link to this heading">#</a></h1>
 <p>Because we don’t know exactly what a WIMP is, we have to make some assumptions about properties we would expect all WIMPs to have in order to detect them. The most robust direct searches for WIMPs, which it turns out also have the greatest sensitivities, make the assumption that all WIMPs, no matter what their theoretical origin, will scatter elastically off a nucleus. By elastic scattering, we mean that before and after the scatter, the species involved are the same. So, in goes a WIMP and strikes a nucleus, and after the collision you are left with the same WIMP and the same species of nucleus. Have a think about why this corresponds to the meaning of elastic scattering in ordinary classical physics. The nucleus, however, has gained some energy, and it turns out that this energy could be sufficient, with the right choice of detector material, to give rise to signals that could potentially be detected in a variety of different ways.</p>
 <p>An additional important assumption made by all direct searches is that WIMPs are all around us in the laboratory. This is true if the dark matter halo of our galaxy exists, consists of WIMPs, and is sufficiently smooth so that there is a non-zero density everywhere within the halo. Recall from Vik’s lectures on the local dark matter halo that the energy density of dark matter in the vicinity of Earth is thought to be something like <span class="math notranslate nohighlight">\(\rm \rho_H=0.3\,GeV\,cm^{-3}\)</span>. This is the total energy density of the WIMP dark matter, dominated by the energy associated the rest masses of the WIMPs.</p>
 <p>Since WIMP masses, though not known with any precision, have their mass scale set by the masses of the known weak vector bosons, we might start by making detectors having particles to scatter with WIMPs that have masses of order <span class="math notranslate nohighlight">\(\rm 100\,GeV/c^2\)</span>, similar to the masses of the <span class="math notranslate nohighlight">\(\rm W\)</span> and <span class="math notranslate nohighlight">\(\rm Z\)</span> bosons. Again, very fortunately, ordinary matter contains many targets of about this mass, the nuclei in atoms. If we choose a target material that has nuclei with masses, in atomic mass units, of around 100, these masses are of the same order as the scale for WIMP masses. Again, we don’t know the WIMP mass for sure to even within an order of magnitude, but in the absence of better information this mass scale is a good place to start. Common targets are Xenon (atomic mass 131AMU), Iodine (127), Germanium (73) and Tungsten (184). These elements may be parts of molecules in a substance that has some observerable behaviour when the nucleus recoils. More about that in Lecture 4.</p>
 <p>In addition, nuclei in atoms are essentially stationary with respect to the lab frame. So we have a compelling and simple picture of a WIMP of mass of order <span class="math notranslate nohighlight">\(\rm 100\,GeV\)</span> coming in with a velocity typical of that of particles in our local dark matter halo, so of order <span class="math notranslate nohighlight">\(\rm 200\,km/s\)</span>, and striking a nucleus at rest. The nucleus gains some energy and recoils. The WIMP survives the collision and emerges but does not interact further in the detector. Because it is an elastic collision, both energy and momentum are conserved.</p>
 <section id="overall-wimp-elastic-scattering-rate-for-an-idealised-detector">
-<h2>Overall WIMP elastic scattering rate for an idealised detector<a class="headerlink" href="#overall-wimp-elastic-scattering-rate-for-an-idealised-detector" title="Permalink to this headline">#</a></h2>
+<h2>Overall WIMP elastic scattering rate for an idealised detector<a class="headerlink" href="#overall-wimp-elastic-scattering-rate-for-an-idealised-detector" title="Link to this heading">#</a></h2>
 <p>Let us consider an idealised detector consisting of a cuboid of nuclei of some element, atomic number <span class="math notranslate nohighlight">\(A\)</span>. The cuboid is of height <span class="math notranslate nohighlight">\(H\)</span>, width <span class="math notranslate nohighlight">\(W\)</span> and length <span class="math notranslate nohighlight">\(L\)</span>, and contains a mass <span class="math notranslate nohighlight">\(M\)</span> in kilograms of the detecting element. The number of nuclei available for WIMPs to scatter off, <span class="math notranslate nohighlight">\(N\)</span>, is</p>
 <div class="math notranslate nohighlight">
 \[\begin{align}
@@ -354,9 +382,9 @@ R_{\rm TOT}(v)&amp;=\frac{1000MN_A\sigma_{\rm NUC}nv}{A}.
 <p>Notice that this scattering rate depends on the total mass <span class="math notranslate nohighlight">\(M\)</span> of the detector, but not the ratio of its side lengths. Any cuboid will have the same scattering rate. In fact, it turns out that only the amount of detector material, the number of nuclei, is present in the rate formula. You can make a WIMP detector any shape you like, and optimise its shape to suit the detectors that are instrumenting it.</p>
 </section>
 <section id="wimp-nucleon-elastic-scattering-modelled-as-a-collision-between-hard-spheres">
-<h2>WIMP nucleon elastic scattering modelled as a collision between hard spheres<a class="headerlink" href="#wimp-nucleon-elastic-scattering-modelled-as-a-collision-between-hard-spheres" title="Permalink to this headline">#</a></h2>
+<h2>WIMP nucleon elastic scattering modelled as a collision between hard spheres<a class="headerlink" href="#wimp-nucleon-elastic-scattering-modelled-as-a-collision-between-hard-spheres" title="Link to this heading">#</a></h2>
 <p>The easiest and most common way of analysing the scattering of nuclei by WIMPs is to treat the collision as if both the WIMP and the target nucleus are hard spheres. In fact, this model is only partly satisfactory. Though it gives some useful insights, some of the results from it are inaccurate, in places highly so. Nonetheless, we shall start by considering sphere scattering and see what it leads us to conclude. The hard sphere scattering model is illustrated below.</p>
-<p><img alt="elastic scattering" src="../_images/wimp_recoil_lab.pdf" /></p>
+<p><img alt="elastic scattering" src="../_images/wimp_recoil_lab.png" /></p>
 <p>Notice that the angle at which the nucleus is scattered is determined classically by whether the collision is a glancing blow or more head-on. The measure of this concept classically is a distance called the impact parameter, labelled with a <span class="math notranslate nohighlight">\(b\)</span> in the diagram. If the impact parameter is less than the sum of the radii of the spheres representing WIMP and nucleus, then the collision occurs. Otherwise, the WIMP misses the nucleus and there is no recoil. This very classical framework is in line with the cross section framework described above, with the cross section for the collision given by <span class="math notranslate nohighlight">\(\pi R^2\)</span>, <span class="math notranslate nohighlight">\(R\)</span> being the sum of the classical radii of the WIMP and the nucleus. However, we might wonder whether this totally classical picture of what happens is really appropriate. This is all material to be discussed in Lecture 3.</p>
 <p>We will use <span class="math notranslate nohighlight">\(\theta\)</span> to denote the angle that the nuclear recoil direction makes with the incident direction of the WIMP in the lab. Conservation of momentum means that the momentum vectors of the incident and scattered WIMP together with the momentum of the scattered nucleus make a non-right-angled triangle. Conservation of momentum means that</p>
 <div class="math notranslate nohighlight">
@@ -424,7 +452,7 @@ E_R^{\rm max}=\frac{2\left({\mu c^2}\right)^2\left(\frac{v_w}{c}\right)^2}{m_Nc^
 <p>If the WIMP velocity is <span class="math notranslate nohighlight">\(\rm 240\,km/s\)</span>, then <span class="math notranslate nohighlight">\(v_w/c={\rm 8\times10^{-4}}\)</span>. If the WIMP mass and the Nuclear mass are both <span class="math notranslate nohighlight">\(\rm 100\,GeV/c^2\)</span> then <span class="math notranslate nohighlight">\(\mu c^2={\rm 50\,GeV}\)</span>, and <span class="math notranslate nohighlight">\(m_Nc^2={\rm 100\,GeV}\)</span>. Substituting all these in we get <span class="math notranslate nohighlight">\(E_R^{\rm max}={\rm 3.2\times10^{-5}\,GeV}\)</span>, or <span class="math notranslate nohighlight">\(\rm 32\, keV\)</span>. This is essentially a best case scenario, where the WIMP and nuclear masses are identical and there is a head-on collision. Note also that at higher values of the recoil energy, quantum effects modify the recoil energy that you get in practice, as discussed in Lecture 3.</p>
 <p>Whether recoil energies like this are detectable depends on whether this amount of energy is enough to disrupt existing bound systems in the vicinity of the recoiling nucleus. It is encouraging to note that typical atomic binding energies are of order <span class="math notranslate nohighlight">\(\rm 10\,eV\)</span>, (the binding energy of the electron in hydrogen in its ground state is <span class="math notranslate nohighlight">\(\rm 13.6\,eV\)</span>). We might therefore expect to be able to derive an observable signature from the debris resulting from the disruption of the orbits of atomic electrons as a consequence of the recoiling nucleus. The nuclear recoil energy is sufficient to ionise or excite multiple neighbouring atoms, or perhaps to cause other processes such as the emission of phonons, quanta of lattice vibration, or cause local material to undergo phase transitions. These possible observational signatures will be discussed further in Lecture 4.</p>
 <section id="probablity-distribution-for-recoil-energies-in-the-hard-sphere-model">
-<h3>Probablity distribution for recoil energies in the hard sphere model<a class="headerlink" href="#probablity-distribution-for-recoil-energies-in-the-hard-sphere-model" title="Permalink to this headline">#</a></h3>
+<h3>Probablity distribution for recoil energies in the hard sphere model<a class="headerlink" href="#probablity-distribution-for-recoil-energies-in-the-hard-sphere-model" title="Link to this heading">#</a></h3>
 <p>This maximum recoil energy isn’t interesting if it turns out that almost all collisions are glancing blows, with much smaller values of the recoil energy. In the hard sphere model, you can use simple geometry to work out the relative probablities of different values of the impact factor <span class="math notranslate nohighlight">\(b\)</span>. From the perspective of the incoming WIMP, the target nucleus presents itself as a circle of radius <span class="math notranslate nohighlight">\(R\)</span>. The points having an impact factor in the range <span class="math notranslate nohighlight">\(b\)</span> to <span class="math notranslate nohighlight">\(b+db\)</span> are in an annulus of width <span class="math notranslate nohighlight">\(b\)</span> and circumference <span class="math notranslate nohighlight">\(2\pi b\)</span>. The probability of attaining such an impact factor is proportional to the area of this annulus, which is <span class="math notranslate nohighlight">\(2\pi b\,db\)</span>. This probability is also a small increment, <span class="math notranslate nohighlight">\(dP\)</span>. We therefore write</p>
 <div class="math notranslate nohighlight">
 \[\begin{align}
@@ -458,7 +486,7 @@ p(E_R)&amp;=\frac{m_N}{2\mu^2 v_w^2}.
 </section>
 </section>
 <section id="wimp-nucleon-elastic-cross-sections">
-<h2>WIMP nucleon elastic cross sections<a class="headerlink" href="#wimp-nucleon-elastic-cross-sections" title="Permalink to this headline">#</a></h2>
+<h2>WIMP nucleon elastic cross sections<a class="headerlink" href="#wimp-nucleon-elastic-cross-sections" title="Link to this heading">#</a></h2>
 <p>The underlying process is the interaction of a WIMP with a neutron or a proton. We have reasonable confidence that WIMPs will scatter off neutrons and protons because they are by definition weakly interacting, and the weak gauge bosons, <span class="math notranslate nohighlight">\(\rm W^{\pm}\)</span> and <span class="math notranslate nohighlight">\(\rm Z^0\)</span> have couplings to nucleons. Of course, the nucleons are in turn composed of quarks and gluons, but at the low energies of WIMP elastic scattering it is protons and neutrons, or nucleons, that act as the fundamental particles inside the nucleus. It is at higher energies accessible only in accelerators where you start to see scattering off individual quarks.</p>
 <p>Since the fundamental process is between a WIMP and a nucleon, its probability is usually expressed in terms of the WIMP nucleon cross section, which we denote by <span class="math notranslate nohighlight">\(\sigma_N\)</span>. This cross section is the same for neutrons and protons because WIMPs are electrically neutral and hence do not couple to the different charges of protons and neutrons. The question is, how is this cross section related to the cross section for the process that actually occurs, which is the elastic scattering of the WIMP off the whole nucleus, <span class="math notranslate nohighlight">\(\sigma_{\rm NUC}\)</span>?</p>
 <p>Naively, a nucleus consists of <span class="math notranslate nohighlight">\(A\)</span> nucleons, so you might expect that <span class="math notranslate nohighlight">\(\sigma_{\rm NUC}\)</span> is perhaps equal to <span class="math notranslate nohighlight">\(A\sigma_N\)</span>. This assumption is based on treating the nucleons in the nucleus as if they act independently of each other. For the nucleons in a nucleus t act independently in this way, two things would have to be true:</p>
@@ -495,11 +523,10 @@ p(E_R)&amp;=\frac{m_N}{2\mu^2 v_w^2}.
 
               
               
-                <footer class="bd-footer-article">
+              
+              
+                <footer class="prev-next-footer">
                   
-<div class="footer-article-items footer-article__inner">
-  
-    <div class="footer-article-item"><!-- Previous / next buttons -->
 <div class="prev-next-area">
     <a class="left-prev"
        href="../chapter1/chapter1.html"
@@ -515,14 +542,11 @@ p(E_R)&amp;=\frac{m_N}{2\mu^2 v_w^2}.
        title="next page">
       <div class="prev-next-info">
         <p class="prev-next-subtitle">next</p>
-        <p class="prev-next-title">Lecture 3 - Perturbative quantum mechanical analysis of WIMP nuclear elastic scattering</p>
+        <p class="prev-next-title">Lecture 3 - Quantum analysis of WIMP nucleus scattering</p>
       </div>
       <i class="fa-solid fa-angle-right"></i>
     </a>
-</div></div>
-  
 </div>
-
                 </footer>
               
             </div>
@@ -530,6 +554,7 @@ p(E_R)&amp;=\frac{m_N}{2\mu^2 v_w^2}.
             
               
                 <div class="bd-sidebar-secondary bd-toc"><div class="sidebar-secondary-items sidebar-secondary__inner">
+
 
   <div class="sidebar-secondary-item">
   <div class="page-toc tocsection onthispage">
@@ -564,9 +589,10 @@ By The Jupyter Book community
   
   <div class="footer-item">
     
+
   <p class="copyright">
     
-      © Copyright 2022.
+      © Copyright 2023.
       <br/>
     
   </p>
@@ -590,8 +616,8 @@ By The Jupyter Book community
   </div>
   
   <!-- Scripts loaded after <body> so the DOM is not blocked -->
-  <script src="../_static/scripts/bootstrap.js?digest=e353d410970836974a52"></script>
-<script src="../_static/scripts/pydata-sphinx-theme.js?digest=e353d410970836974a52"></script>
+  <script src="../_static/scripts/bootstrap.js?digest=8d27b9dea8ad943066ae"></script>
+<script src="../_static/scripts/pydata-sphinx-theme.js?digest=8d27b9dea8ad943066ae"></script>
 
   <footer class="bd-footer">
   </footer>

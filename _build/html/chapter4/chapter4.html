@@ -1,15 +1,14 @@
 
-
 <!DOCTYPE html>
 
 
-<html >
+<html lang="en" data-content_root="../" >
 
   <head>
     <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="generator" content="Docutils 0.17.1: http://docutils.sourceforge.net/" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="viewport" content="width=device-width, initial-scale=1" />
 
-    <title>Differential rate for WIMP scattering &#8212; My Jupyter Book</title>
+    <title>Lecture 4 - Differential rate for WIMP scattering &#8212; My Jupyter Book</title>
   
   
   
@@ -19,56 +18,54 @@
   </script>
   
   <!-- Loaded before other Sphinx assets -->
-  <link href="../_static/styles/theme.css?digest=e353d410970836974a52" rel="stylesheet" />
-<link href="../_static/styles/bootstrap.css?digest=e353d410970836974a52" rel="stylesheet" />
-<link href="../_static/styles/pydata-sphinx-theme.css?digest=e353d410970836974a52" rel="stylesheet" />
+  <link href="../_static/styles/theme.css?digest=8d27b9dea8ad943066ae" rel="stylesheet" />
+<link href="../_static/styles/bootstrap.css?digest=8d27b9dea8ad943066ae" rel="stylesheet" />
+<link href="../_static/styles/pydata-sphinx-theme.css?digest=8d27b9dea8ad943066ae" rel="stylesheet" />
 
   
-  <link href="../_static/vendor/fontawesome/6.1.2/css/all.min.css?digest=e353d410970836974a52" rel="stylesheet" />
-  <link rel="preload" as="font" type="font/woff2" crossorigin href="../_static/vendor/fontawesome/6.1.2/webfonts/fa-solid-900.woff2" />
-<link rel="preload" as="font" type="font/woff2" crossorigin href="../_static/vendor/fontawesome/6.1.2/webfonts/fa-brands-400.woff2" />
-<link rel="preload" as="font" type="font/woff2" crossorigin href="../_static/vendor/fontawesome/6.1.2/webfonts/fa-regular-400.woff2" />
+  <link href="../_static/vendor/fontawesome/6.5.1/css/all.min.css?digest=8d27b9dea8ad943066ae" rel="stylesheet" />
+  <link rel="preload" as="font" type="font/woff2" crossorigin href="../_static/vendor/fontawesome/6.5.1/webfonts/fa-solid-900.woff2" />
+<link rel="preload" as="font" type="font/woff2" crossorigin href="../_static/vendor/fontawesome/6.5.1/webfonts/fa-brands-400.woff2" />
+<link rel="preload" as="font" type="font/woff2" crossorigin href="../_static/vendor/fontawesome/6.5.1/webfonts/fa-regular-400.woff2" />
 
-    <link rel="stylesheet" type="text/css" href="../_static/pygments.css" />
-    <link rel="stylesheet" href="../_static/styles/sphinx-book-theme.css?digest=14f4ca6b54d191a8c7657f6c759bf11a5fb86285" type="text/css" />
-    <link rel="stylesheet" type="text/css" href="../_static/togglebutton.css" />
-    <link rel="stylesheet" type="text/css" href="../_static/copybutton.css" />
-    <link rel="stylesheet" type="text/css" href="../_static/mystnb.4510f1fc1dee50b3e5859aac5469c37c29e427902b24a333a5f9fcb2f0b3ac41.css" />
-    <link rel="stylesheet" type="text/css" href="../_static/sphinx-thebe.css" />
-    <link rel="stylesheet" type="text/css" href="../_static/design-style.4045f2051d55cab465a707391d5b2007.min.css" />
+    <link rel="stylesheet" type="text/css" href="../_static/pygments.css?v=fa44fd50" />
+    <link rel="stylesheet" type="text/css" href="../_static/styles/sphinx-book-theme.css?v=a3416100" />
+    <link rel="stylesheet" type="text/css" href="../_static/togglebutton.css?v=13237357" />
+    <link rel="stylesheet" type="text/css" href="../_static/copybutton.css?v=76b2166b" />
+    <link rel="stylesheet" type="text/css" href="../_static/mystnb.4510f1fc1dee50b3e5859aac5469c37c29e427902b24a333a5f9fcb2f0b3ac41.css?v=be8a1c11" />
+    <link rel="stylesheet" type="text/css" href="../_static/sphinx-thebe.css?v=4fa983c6" />
+    <link rel="stylesheet" type="text/css" href="../_static/sphinx-design.min.css?v=95c83b7e" />
   
   <!-- Pre-loaded scripts that we'll load fully later -->
-  <link rel="preload" as="script" href="../_static/scripts/bootstrap.js?digest=e353d410970836974a52" />
-<link rel="preload" as="script" href="../_static/scripts/pydata-sphinx-theme.js?digest=e353d410970836974a52" />
+  <link rel="preload" as="script" href="../_static/scripts/bootstrap.js?digest=8d27b9dea8ad943066ae" />
+<link rel="preload" as="script" href="../_static/scripts/pydata-sphinx-theme.js?digest=8d27b9dea8ad943066ae" />
+  <script src="../_static/vendor/fontawesome/6.5.1/js/all.min.js?digest=8d27b9dea8ad943066ae"></script>
 
-    <script data-url_root="../" id="documentation_options" src="../_static/documentation_options.js"></script>
-    <script src="../_static/jquery.js"></script>
-    <script src="../_static/underscore.js"></script>
-    <script src="../_static/doctools.js"></script>
-    <script src="../_static/clipboard.min.js"></script>
-    <script src="../_static/copybutton.js"></script>
-    <script src="../_static/scripts/sphinx-book-theme.js?digest=5a5c038af52cf7bc1a1ec88eea08e6366ee68824"></script>
+    <script src="../_static/documentation_options.js?v=9eb32ce0"></script>
+    <script src="../_static/doctools.js?v=9a2dae69"></script>
+    <script src="../_static/sphinx_highlight.js?v=dc90522c"></script>
+    <script src="../_static/clipboard.min.js?v=a7894cd8"></script>
+    <script src="../_static/copybutton.js?v=f281be69"></script>
+    <script src="../_static/scripts/sphinx-book-theme.js?v=887ef09a"></script>
     <script>let toggleHintShow = 'Click to show';</script>
     <script>let toggleHintHide = 'Click to hide';</script>
     <script>let toggleOpenOnPrint = 'true';</script>
-    <script src="../_static/togglebutton.js"></script>
+    <script src="../_static/togglebutton.js?v=4a39c7ea"></script>
     <script>var togglebuttonSelector = '.toggle, .admonition.dropdown';</script>
-    <script src="../_static/design-tabs.js"></script>
-    <script>const THEBE_JS_URL = "https://unpkg.com/thebe@0.8.2/lib/index.js"
-const thebe_selector = ".thebe,.cell"
-const thebe_selector_input = "pre"
-const thebe_selector_output = ".output, .cell_output"
-</script>
-    <script async="async" src="../_static/sphinx-thebe.js"></script>
-    <script async="async" src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+    <script src="../_static/design-tabs.js?v=36754332"></script>
+    <script>const THEBE_JS_URL = "https://unpkg.com/thebe@0.8.2/lib/index.js"; const thebe_selector = ".thebe,.cell"; const thebe_selector_input = "pre"; const thebe_selector_output = ".output, .cell_output"</script>
+    <script async="async" src="../_static/sphinx-thebe.js?v=c100c467"></script>
+    <script>var togglebuttonSelector = '.toggle, .admonition.dropdown';</script>
+    <script>const THEBE_JS_URL = "https://unpkg.com/thebe@0.8.2/lib/index.js"; const thebe_selector = ".thebe,.cell"; const thebe_selector_input = "pre"; const thebe_selector_output = ".output, .cell_output"</script>
     <script>window.MathJax = {"options": {"processHtmlClass": "tex2jax_process|mathjax_process|math|output_area"}}</script>
+    <script defer="defer" src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
     <script>DOCUMENTATION_OPTIONS.pagename = 'chapter4/chapter4';</script>
     <link rel="index" title="Index" href="../genindex.html" />
     <link rel="search" title="Search" href="../search.html" />
-    <link rel="next" title="Detectable Signals from Nuclear Recoils" href="../chapter5/chapter5.html" />
+    <link rel="next" title="Lecture 5 - Detectable Signals from Nuclear Recoils" href="../chapter5/chapter5.html" />
     <link rel="prev" title="Lecture 3 - Quantum analysis of WIMP nucleus scattering" href="../chapter3/chapter3.html" />
   <meta name="viewport" content="width=device-width, initial-scale=1"/>
-  <meta name="docsearch:language" content="None"/>
+  <meta name="docsearch:language" content="en"/>
   </head>
   
   
@@ -76,7 +73,15 @@ const thebe_selector_output = ".output, .cell_output"
 
   
   
-  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <a id="pst-skip-link" class="skip-link" href="#main-content">Skip to main content</a>
+  
+  <div id="pst-scroll-pixel-helper"></div>
+  
+  <button type="button" class="btn rounded-pill" id="pst-back-to-top">
+    <i class="fa-solid fa-arrow-up"></i>
+    Back to top
+  </button>
+
   
   <input type="checkbox"
           class="sidebar-toggle"
@@ -111,11 +116,14 @@ const thebe_selector_output = ".output, .cell_output"
 </form></div>
   </div>
   
-    <nav class="bd-header navbar navbar-expand-lg bd-navbar">
-    </nav>
+    <header class="bd-header navbar navbar-expand-lg bd-navbar">
+    </header>
   
+
   <div class="bd-container">
     <div class="bd-container__inner bd-page-width">
+      
+      
       
       <div class="bd-sidebar-primary bd-sidebar">
         
@@ -130,6 +138,7 @@ const thebe_selector_output = ".output, .cell_output"
   
     <div class="sidebar-primary-items__start sidebar-primary__section">
         <div class="sidebar-primary-item">
+
   
 
 <a class="navbar-brand logo" href="../dark_matter_detection.html">
@@ -138,10 +147,22 @@ const thebe_selector_output = ".output, .cell_output"
   
   
   
+  
     <p class="title logo__title">My Jupyter Book</p>
   
 </a></div>
-        <div class="sidebar-primary-item"><nav class="bd-links" id="bd-docs-nav" aria-label="Main">
+        <div class="sidebar-primary-item">
+
+ <script>
+ document.write(`
+   <button class="btn navbar-btn search-button-field search-button__button" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <i class="fa-solid fa-magnifying-glass"></i>
+    <span class="search-button__default-text">Search</span>
+    <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+   </button>
+ `);
+ </script></div>
+        <div class="sidebar-primary-item"><nav class="bd-links bd-docs-nav" aria-label="Main">
     <div class="bd-toc-item navbar-nav active">
         
         <ul class="nav bd-sidenav bd-sidenav__home-link">
@@ -189,9 +210,9 @@ const thebe_selector_output = ".output, .cell_output"
   
     <div class="header-article-items__start">
       
-        <div class="header-article-item"><label class="sidebar-toggle primary-toggle btn btn-sm" for="__primary" title="Toggle primary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
+        <div class="header-article-item"><button class="sidebar-toggle primary-toggle btn btn-sm" title="Toggle primary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
   <span class="fa-solid fa-bars"></span>
-</label></div>
+</button></div>
       
     </div>
   
@@ -266,26 +287,28 @@ const thebe_selector_output = ".output, .cell_output"
 </button>
 
 
+
 <script>
 document.write(`
-  <button class="theme-switch-button btn btn-sm btn-outline-primary navbar-btn rounded-circle" title="light/dark" aria-label="light/dark" data-bs-placement="bottom" data-bs-toggle="tooltip">
-    <span class="theme-switch" data-mode="light"><i class="fa-solid fa-sun"></i></span>
-    <span class="theme-switch" data-mode="dark"><i class="fa-solid fa-moon"></i></span>
-    <span class="theme-switch" data-mode="auto"><i class="fa-solid fa-circle-half-stroke"></i></span>
+  <button class="btn btn-sm navbar-btn theme-switch-button" title="light/dark" aria-label="light/dark" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <span class="theme-switch nav-link" data-mode="light"><i class="fa-solid fa-sun fa-lg"></i></span>
+    <span class="theme-switch nav-link" data-mode="dark"><i class="fa-solid fa-moon fa-lg"></i></span>
+    <span class="theme-switch nav-link" data-mode="auto"><i class="fa-solid fa-circle-half-stroke fa-lg"></i></span>
   </button>
 `);
 </script>
 
+
 <script>
 document.write(`
   <button class="btn btn-sm navbar-btn search-button search-button__button" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
-    <i class="fa-solid fa-magnifying-glass"></i>
+    <i class="fa-solid fa-magnifying-glass fa-lg"></i>
   </button>
 `);
 </script>
-<label class="sidebar-toggle secondary-toggle btn btn-sm" for="__secondary"title="Toggle secondary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
+<button class="sidebar-toggle secondary-toggle btn btn-sm" title="Toggle secondary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
     <span class="fa-solid fa-list"></span>
-</label>
+</button>
 </div></div>
       
     </div>
@@ -296,7 +319,7 @@ document.write(`
               
 
 <div id="jb-print-docs-body" class="onlyprint">
-    <h1>Differential rate for WIMP scattering</h1>
+    <h1>Lecture 4 - Differential rate for WIMP scattering</h1>
     <!-- Table of contents -->
     <div id="print-main-content">
         <div id="jb-print-toc">
@@ -322,10 +345,10 @@ document.write(`
               
                 
 <div id="searchbox"></div>
-                <article class="bd-article" role="main">
+                <article class="bd-article">
                   
-  <section class="tex2jax_ignore mathjax_ignore" id="differential-rate-for-wimp-scattering">
-<h1>Differential rate for WIMP scattering<a class="headerlink" href="#differential-rate-for-wimp-scattering" title="Permalink to this headline">#</a></h1>
+  <section class="tex2jax_ignore mathjax_ignore" id="lecture-4-differential-rate-for-wimp-scattering">
+<h1>Lecture 4 - Differential rate for WIMP scattering<a class="headerlink" href="#lecture-4-differential-rate-for-wimp-scattering" title="Link to this heading">#</a></h1>
 <p>In the first two lectures we learned some inputs that feed into the rate at which WIMPs might cause energy depositions in a detector. What we are after is a prediction for the following question: If we have a detector that is sensitive to elastic collisions of WIMPs, giving rise to nuclear recoils in the energy range <span class="math notranslate nohighlight">\(E_R\)</span> to <span class="math notranslate nohighlight">\(E_R+\Delta E_R\)</span>, how often will we detect such a recoil?</p>
 <p>The first part of answering this question was at the start of Lecture 2. We showed that the total rate at which WIMPs of velocity <span class="math notranslate nohighlight">\(v_w\)</span> scatter off nuclei in a detector of mass <span class="math notranslate nohighlight">\(M\)</span> consisting of nuclei of atomic mass <span class="math notranslate nohighlight">\(A\)</span> atomic mass units, with a cross section for elastic scattering of a WIMP off a nucleus given by <span class="math notranslate nohighlight">\(\sigma_{\rm NUC}\)</span>, and a number density of WIMPs <span class="math notranslate nohighlight">\(n\)</span> is</p>
 <div class="math notranslate nohighlight">
@@ -334,7 +357,7 @@ R_{\rm TOT}(v)&amp;=\frac{1000MN_A\sigma_{\rm NUC}nv_w}{A}.
 \tag{2.4}
 \end{align}\]</div>
 <section id="units-of-the-rate-formula">
-<h2>Units of the rate formula<a class="headerlink" href="#units-of-the-rate-formula" title="Permalink to this headline">#</a></h2>
+<h2>Units of the rate formula<a class="headerlink" href="#units-of-the-rate-formula" title="Link to this heading">#</a></h2>
 <p>We are going to need to think about the units of things. Let me split the formula up into pieces and consider what units things naturally occur in.</p>
 <div class="math notranslate nohighlight">
 \[\begin{align}
@@ -365,7 +388,7 @@ R_{\rm TOT}(v_w) [s^{-1}]=\frac{10^{-31}\,M_D\,{\rm [kg]}\,N_A\,\sigma_{\rm NUC}
 \end{align*}\]</div>
 </section>
 <section id="differential-rate">
-<h2>Differential rate<a class="headerlink" href="#differential-rate" title="Permalink to this headline">#</a></h2>
+<h2>Differential rate<a class="headerlink" href="#differential-rate" title="Link to this heading">#</a></h2>
 <p>The total interaction rate <span class="math notranslate nohighlight">\(R_{\rm TOT}\)</span> is the total number of times per second that our population of WIMPs, all having velocity <span class="math notranslate nohighlight">\(v_w\)</span>, undergo elastic collisions with nuclei. Given that those collisions occur, in the hard sphere model where we ignore interference effects and the nuclear structure function, the probability density for the recoil energy is a rectangle, with a uniform density up to an energy of <span class="math notranslate nohighlight">\(2\mu^2m_w^2/m_N\)</span>.</p>
 <div class="math notranslate nohighlight">
 \[\begin{split}\begin{align*}
@@ -396,7 +419,7 @@ in <span class="math notranslate nohighlight">\(\rm GeV^{-1}\)</span>.</p>
 <p>The differential rate is used if you want to know how often you’ll see a nuclear recoil with energy in the range <span class="math notranslate nohighlight">\(E_R\)</span> to <span class="math notranslate nohighlight">\(E_R+\Delta E_R\)</span>. You multiply <span class="math notranslate nohighlight">\(dR/dE_R\)</span> at that energy by the energy range <span class="math notranslate nohighlight">\(\Delta E_R\)</span>, and the result is the rate of nuclear recoils in that energy range.</p>
 </section>
 <section id="incorporating-the-nuclear-structure-function">
-<h2>Incorporating the nuclear structure function<a class="headerlink" href="#incorporating-the-nuclear-structure-function" title="Permalink to this headline">#</a></h2>
+<h2>Incorporating the nuclear structure function<a class="headerlink" href="#incorporating-the-nuclear-structure-function" title="Link to this heading">#</a></h2>
 <p>In lecture 3, we learned also that this rate gets depleted because of the structure function of the nucleus, <span class="math notranslate nohighlight">\(F^2(E_R)\)</span>, depletes the rate of nuclear recoils at larger values of recoil energy <span class="math notranslate nohighlight">\(E_R\)</span> relative to the rate at zero recoil energy, by a factor given by Equation 3.4.</p>
 <div class="math notranslate nohighlight">
 \[\begin{align*}
@@ -414,7 +437,7 @@ F^2(E_R)\times\frac{(m_Nc^2)\,{\rm [GeV]}}{2(\mu c^2\,{\rm [GeV]})^2\frac{v_w^2}
 \end{align*}\end{split}\]</div>
 </section>
 <section id="converting-to-the-nucleon-cross-section">
-<h2>Converting to the nucleon cross section<a class="headerlink" href="#converting-to-the-nucleon-cross-section" title="Permalink to this headline">#</a></h2>
+<h2>Converting to the nucleon cross section<a class="headerlink" href="#converting-to-the-nucleon-cross-section" title="Link to this heading">#</a></h2>
 <p>So far we have been regarding the scattering entity as the entire nucleus, and writing the cross section for the entire nucleus scattering as <span class="math notranslate nohighlight">\(\sigma_{\rm NUC}\)</span>. However, in dark matter physics, the quantity that is usually used to represent the cross section is the elastic cross section for the scattering of WIMPs off individual nucleons, protons or neutrons. This quantity <span class="math notranslate nohighlight">\(\sigma_N\)</span> is nominally the same for neutrons and protons, since they are effectively equivalent when it comes to the weak interactions underlying the scattering process.</p>
 <p>The naive answer is that each nucleus contains A nucleons, therefore <span class="math notranslate nohighlight">\(\sigma_{\rm NUC}^{\rm Naive}=A\sigma_N\)</span>. However, this supposes that the nucleons in the nucleus are all independent of each other. In fact, this is not true, in two senses. First, they act coherently with regards to the interaction itself. Second, when the interaction has taken place, the entire nucleus recoils, not just a single nucleon.</p>
 <p>In terms of coherence of the interaction, if we assume the amplitude for scattering off one nucleon is <span class="math notranslate nohighlight">\(\psi\)</span>, then if the nucleons were independent, the probability of scattering off the whole nucleus would be the sum of the probabities for each nucleon, <span class="math notranslate nohighlight">\(P=|\psi|^2+|\psi|^s+\cdots{\rm (A\,terms)}\cdots+|\psi|^2=A|\psi|^2\)</span>. However, if the scattering processes off each of the nucleons are all coherent, then <span class="math notranslate nohighlight">\(P=|\psi+\psi+\cdots{\rm (A\,terms)}\cdots+\psi|^2=A^2|\psi|^2\)</span>. So, the coherent scattering case has a factor of <span class="math notranslate nohighlight">\(A\)</span> larger cross section than the incoherent scattering case.</p>
@@ -437,7 +460,7 @@ F^2(E_R)\times\frac{(m_Nc^2)\,{\rm [GeV]}}{2(\mu c^2\,{\rm [GeV]})^2\frac{v_w^2}
 <p>In the final line we have cancelled a factor of <span class="math notranslate nohighlight">\(v_w\)</span>, and moved the <span class="math notranslate nohighlight">\(c^2\)</span> that was underneath <span class="math notranslate nohighlight">\(v_w^2\)</span> in the denominator to the numerator. I have also hidden everything but the remaining factor of <span class="math notranslate nohighlight">\(1/v_w\)</span> in a factor <span class="math notranslate nohighlight">\(Q\)</span>, in preparation for discussion of the velocity distribution.</p>
 </section>
 <section id="velocity-distribution-of-wimps">
-<h2>Velocity distribution of WIMPs<a class="headerlink" href="#velocity-distribution-of-wimps" title="Permalink to this headline">#</a></h2>
+<h2>Velocity distribution of WIMPs<a class="headerlink" href="#velocity-distribution-of-wimps" title="Link to this heading">#</a></h2>
 <p>This differential rate assumes that all the WIMPs have the same velocity <span class="math notranslate nohighlight">\(v_w\)</span> when they strike the nucleus. In fact, as Vik taught you, the dark matter is thermalised in the gravitational potential of the galaxy. This means that the probability density for the WIMP velocity, which we call <span class="math notranslate nohighlight">\(p(v)\)</span> is the Maxwell Bolzmann distribution which you will have encountered in statistical mechanics. The Maxwell Bolzmann distribution of velocities is</p>
 <div class="math notranslate nohighlight">
 \[\begin{align*}
@@ -483,7 +506,7 @@ v_{\rm min}=\sqrt{\frac{m_NE_R}{2\mu^2}}
 \end{align*}\]</div>
 </section>
 <section id="dark-matter-rate-units-d-r-u">
-<h2>Dark matter Rate Units (D.R.U.)<a class="headerlink" href="#dark-matter-rate-units-d-r-u" title="Permalink to this headline">#</a></h2>
+<h2>Dark matter Rate Units (D.R.U.)<a class="headerlink" href="#dark-matter-rate-units-d-r-u" title="Link to this heading">#</a></h2>
 <p>Once again, the experimentalists have invented their own units that reflect the realities of the lab. The D.R.U., or dark matter
 rate unit, is events per kilogram of detector per keV, per day. The above rate is per second, so needs multiplying by a factor of
 86400, the number of seconds in a day to move towards a differential rate in D.R.U. In addition, this is the rate for a <span class="math notranslate nohighlight">\(\rm GeV\)</span> wide energy band, so we must divide by <span class="math notranslate nohighlight">\(10^6\)</span>. finally, we divide left and right by <span class="math notranslate nohighlight">\(M_D\)</span>, the mass of the detector in kilograms, to arrive at a formula for the differential rate per kilogram of detector, in D.R.U. units,</p>
@@ -510,7 +533,7 @@ rate unit, is events per kilogram of detector per keV, per day. The above rate i
 \end{align*}\]</div>
 </section>
 <section id="results-for-an-example-experiment">
-<h2>Results for an example experiment<a class="headerlink" href="#results-for-an-example-experiment" title="Permalink to this headline">#</a></h2>
+<h2>Results for an example experiment<a class="headerlink" href="#results-for-an-example-experiment" title="Link to this heading">#</a></h2>
 <p>In the PYTHON code below, I have plotted the differential event rate for a <span class="math notranslate nohighlight">\(\rm 1000\,kg\)</span> detector made of liquid Xenon, assuming a WIMP mass of <span class="math notranslate nohighlight">\(\rm 100\,GeV\)</span>. I have used Equation 4.3 multiplied by the detector mass. I have also plotted the total event rate, by adding differential event rates in each of the bins for my recoil energy array, and multiplied by 365 to get the total events in a year. You’ll see that if the WIMP mass were actually <span class="math notranslate nohighlight">\(\rm 100\,GeV\)</span>, and the WIMP-nucleon cross section were indeed <span class="math notranslate nohighlight">\(\rm 10^{-9}\,pb\)</span>, and the halo density really were <span class="math notranslate nohighlight">\(\rm 0.45\,GeV/cc\)</span>, you would have 10 events at the end of one year. Notice, however, that half of these events are below a recoil energy of <span class="math notranslate nohighlight">\(\rm 5\,keV\)</span>, rendering them difficult to detect given the reduced discrimination and increased level of backgrounds at low energies in realisitic detectors.</p>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
@@ -581,7 +604,7 @@ rate unit, is events per kilogram of detector per keV, per day. The above rate i
 <div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>der= 3.0003000299029903e-09
 </pre></div>
 </div>
-<img alt="../_images/8880d15e947b1ae1369efa59323cb9f39f6cb1111f7e0b2f76f798ef669ae4b2.png" src="../_images/8880d15e947b1ae1369efa59323cb9f39f6cb1111f7e0b2f76f798ef669ae4b2.png" />
+<img alt="../_images/fbff67a176254cfa531ce1fd8c5f4a71e42b85ad577bb7a1097deee26d9e3d45.png" src="../_images/fbff67a176254cfa531ce1fd8c5f4a71e42b85ad577bb7a1097deee26d9e3d45.png" />
 </div>
 </div>
 </section>
@@ -612,11 +635,10 @@ rate unit, is events per kilogram of detector per keV, per day. The above rate i
 
               
               
-                <footer class="bd-footer-article">
+              
+              
+                <footer class="prev-next-footer">
                   
-<div class="footer-article-items footer-article__inner">
-  
-    <div class="footer-article-item"><!-- Previous / next buttons -->
 <div class="prev-next-area">
     <a class="left-prev"
        href="../chapter3/chapter3.html"
@@ -632,14 +654,11 @@ rate unit, is events per kilogram of detector per keV, per day. The above rate i
        title="next page">
       <div class="prev-next-info">
         <p class="prev-next-subtitle">next</p>
-        <p class="prev-next-title">Detectable Signals from Nuclear Recoils</p>
+        <p class="prev-next-title">Lecture 5 - Detectable Signals from Nuclear Recoils</p>
       </div>
       <i class="fa-solid fa-angle-right"></i>
     </a>
-</div></div>
-  
 </div>
-
                 </footer>
               
             </div>
@@ -647,6 +666,7 @@ rate unit, is events per kilogram of detector per keV, per day. The above rate i
             
               
                 <div class="bd-sidebar-secondary bd-toc"><div class="sidebar-secondary-items sidebar-secondary__inner">
+
 
   <div class="sidebar-secondary-item">
   <div class="page-toc tocsection onthispage">
@@ -682,9 +702,10 @@ By The Jupyter Book community
   
   <div class="footer-item">
     
+
   <p class="copyright">
     
-      © Copyright 2022.
+      © Copyright 2023.
       <br/>
     
   </p>
@@ -708,8 +729,8 @@ By The Jupyter Book community
   </div>
   
   <!-- Scripts loaded after <body> so the DOM is not blocked -->
-  <script src="../_static/scripts/bootstrap.js?digest=e353d410970836974a52"></script>
-<script src="../_static/scripts/pydata-sphinx-theme.js?digest=e353d410970836974a52"></script>
+  <script src="../_static/scripts/bootstrap.js?digest=8d27b9dea8ad943066ae"></script>
+<script src="../_static/scripts/pydata-sphinx-theme.js?digest=8d27b9dea8ad943066ae"></script>
 
   <footer class="bd-footer">
   </footer>
